@@ -1,0 +1,15 @@
+Welcome to the commbond-web wiki!
+
+Basic architecture for PoC:
+
+## Database 
+use Airtable as a simple Excel-like DB (https://airtable.com/)
+
+## Backend/ Sever-side
+Web Server to communicate with Bot API 
+- hosted on Heroku free tier: https://commbond.herokuapp.com/
+- nodeJS server using NestJS as an API framework
+- Using [NestJs-Telegraf](https://www.npmjs.com/package/nestjs-telegraf) as a premade Telegram module on NestJS. Documentation [here](https://telegraf.js.org/#/).
+
+## Frontend/ Client-side
+- Telegram Bot @CommBondBot
