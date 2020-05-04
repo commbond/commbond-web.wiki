@@ -14,3 +14,8 @@ Web Server to communicate with Bot API
 
 ## Frontend/ Client-side
 - Telegram Bot @CommBondBot
+
+## To start contributing
+Ask existing developers to get below:
+1. .env tokens and keys for calling Airtable base and Telegram chatbot APIs
+2. access to Airtable DB
